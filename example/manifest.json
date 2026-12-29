@@ -1,0 +1,10 @@
+{
+  "repository": "example/orders",
+  "revision": "synthetic-demo-v1",
+  "requirements": [
+    {"id": "R1", "text": "After submitting an order, the user sees the confirmation 'Order created'."},
+    {"id": "R2", "text": "Retrying an order with the same request ID creates exactly one order."},
+    {"id": "R3", "text": "The audit record contains the identity of the authenticated order creator."}
+  ],
+  "files": ["orders.spec.ts"]
+}

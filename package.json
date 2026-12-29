@@ -1,0 +1,17 @@
+{
+  "name": "testlens-open",
+  "version": "0.1.0",
+  "description": "Evidence-grounded business requirement coverage review for Playwright source",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "demo": "node testlens.cjs demo demo-output"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "license": "MIT"
+}
